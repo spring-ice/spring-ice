@@ -29,10 +29,10 @@ I build small, sharp tools — Rust programs, Cloudflare Workers, and self-hoste
 
 ## Projects
 
+<!-- PROJECTS:START -->
 | Project | Description | Language |
 | --- | --- | --- |
-<!-- PROJECTS:START -->
-| [cf2dns-actions](https://github.com/spring-ice/cf2dns-actions) | Cloudflare preferred-IP updater for GitHub Actions | Python |
+| [cf2dns-actions](https://github.com/spring-ice/cf2dns-actions) | — | Python |
 <!-- PROJECTS:END -->
 
 ## GitHub Stats
