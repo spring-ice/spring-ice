@@ -1,6 +1,7 @@
 """Update the projects table in README.md from the GitHub API."""
 
 import json
+import os
 import re
 import urllib.request
 from pathlib import Path
@@ -13,13 +14,16 @@ README = Path(__file__).resolve().parent.parent / "README.md"
 
 
 def fetch_repos():
-    request = urllib.request.Request(
-        API_URL,
-        headers={
-            "User-Agent": "spring-ice-profile-updater",
-            "Accept": "application/vnd.github+json",
-        },
-    )
+    headers = {
+        "User-Agent": "spring-ice-profile-updater",
+        "Accept": "application/vnd.github+json",
+    }
+    # Use the workflow GITHUB_TOKEN when available to avoid the low
+    # unauthenticated API rate limit on shared runners.
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = urllib.request.Request(API_URL, headers=headers)
     with urllib.request.urlopen(request) as response:
         return json.load(response)
 
