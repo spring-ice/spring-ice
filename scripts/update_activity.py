@@ -10,7 +10,8 @@ from pathlib import Path
 USER = "spring-ice"
 EVENTS_URL = "https://api.github.com/users/spring-ice/events/public?per_page=30"
 REPOS_URL = "https://api.github.com/users/spring-ice/repos?per_page=100&sort=updated"
-MAX_ITEMS = 8
+MAX_ITEMS = 5
+EXCLUDED = {"spring-ice", "spring-ice.github.io"}
 START = "<!-- ACTIVITY:START -->"
 END = "<!-- ACTIVITY:END -->"
 
@@ -36,15 +37,14 @@ def format_event(event, repo_urls):
     if not date or not full_name:
         return None
     short_name = full_name.rsplit("/", 1)[-1]
+    if short_name in EXCLUDED:
+        return None
     repo_url = repo_urls.get(full_name) or f"https://github.com/{full_name}"
     repo_link = f"[{short_name}]({repo_url})"
     payload = event.get("payload") or {}
     event_type = event.get("type")
     if event_type == "PushEvent":
-        count = payload.get("size")
-        if count is None:
-            count = len(payload.get("commits") or [])
-        return f"- {date} · 推送到 {repo_link}（{count} 个 commit）"
+        return f"- {date} · 推送到 {repo_link}"
     if event_type == "CreateEvent":
         ref_type = payload.get("ref_type")
         ref = payload.get("ref")
@@ -81,12 +81,12 @@ def main():
             if not isinstance(event, dict):
                 continue
             line = format_event(event, repo_urls)
-            if line:
+            if line and line not in lines:
                 lines.append(line)
             if len(lines) >= MAX_ITEMS:
                 break
     if not lines and isinstance(repos, list):
-        recent = sorted((r for r in repos if isinstance(r, dict) and r.get("pushed_at")), key=lambda r: r["pushed_at"], reverse=True)
+        recent = sorted((r for r in repos if isinstance(r, dict) and r.get("pushed_at") and r.get("name") not in EXCLUDED), key=lambda r: r["pushed_at"], reverse=True)
         for repo in recent[:MAX_ITEMS]:
             date = str(repo["pushed_at"])[:10]
             lines.append(f"- {date} · 推送到 [{repo['name']}]({repo['html_url']})")
