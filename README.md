@@ -29,19 +29,17 @@ I build small, sharp tools — Rust programs, Cloudflare Workers, and self-hoste
 
 ## Projects
 
-| Project | Description |
-| --- | --- |
-| [springice.cc](https://springice.cc) | Personal site, served from the edge |
-| Cloudflare Workers | Subscription converters, placeholders, and edge utilities |
-| Rust Tools | Small native utilities, built for speed |
+| Project | Description | Language |
+| --- | --- | --- |
+<!-- PROJECTS:START -->
+| [cf2dns-actions](https://github.com/spring-ice/cf2dns-actions) | Cloudflare preferred-IP updater for GitHub Actions | Python |
+<!-- PROJECTS:END -->
 
 ## GitHub Stats
 
 <div align="center">
 
-![SpringIce's GitHub stats](https://github-readme-stats.vercel.app/api?username=spring-ice&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=spring-ice&layout=compact&theme=tokyonight&hide_border=true)
+![Metrics](./github-metrics.svg)
 
 </div>
 
