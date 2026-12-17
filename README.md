@@ -11,17 +11,16 @@ Building in Rust · Cloudflare · Open Source
 
 </div>
 
+写小工具的人。最近在用 Rust 和 Cloudflare，把自己的服务全部搬到 GitHub 上托管。
+
 ---
 
 ## 关于我
 
-我做小而锋利的工具：Rust 程序、Cloudflare Workers 和自托管服务，追求快、隐私、自己掌控。
 
-I build small, sharp tools — Rust programs, Cloudflare Workers, and self-hosted services that stay fast and under my own control.
-
-- 🦀 Rust：性能关键的小工具
-- ☁️ Cloudflare：Workers / DNS / 边缘路由 / 优选 IP
-- 🐧 Linux：服务器、Docker、自动化
+- Rust 小工具
+- Cloudflare Workers 与 DNS
+- Linux、Docker、自动化
 
 ## 技术栈
 
@@ -38,6 +37,12 @@ I build small, sharp tools — Rust programs, Cloudflare Workers, and self-hoste
 | [cf2dns-actions](https://github.com/spring-ice/cf2dns-actions) | Cloudflare 优选 IP 自动测速，每 15 分钟同步到 DNSPod 移动/联通/电信三线解析 |
 | [springice.cc](https://springice.cc) | 个人主页，GitHub Pages 托管 + Cloudflare for SaaS + 优选 IP 加速，内容与 GitHub 主页自动同步 |
 | Cloudflare 工具集 | 订阅转换、占位页、边缘工具，跑在 Workers 免费档上 |
+
+## 最近动态
+
+<!-- ACTIVITY:START -->
+- 动态加载中…
+<!-- ACTIVITY:END -->
 
 ## 全部仓库（自动更新）
 
