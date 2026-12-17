@@ -4,7 +4,8 @@
 
 # SpringIce
 
-**春冰 · Building in Rust · Cloudflare · Open Source**
+**春天的冰**<br>
+Building in Rust · Cloudflare · Open Source
 
 [springice.cc](https://springice.cc) · [GitHub](https://github.com/spring-ice)
 
