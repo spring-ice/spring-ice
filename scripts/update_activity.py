@@ -85,6 +85,11 @@ def main():
                 lines.append(line)
             if len(lines) >= MAX_ITEMS:
                 break
+    if not lines and isinstance(repos, list):
+        recent = sorted((r for r in repos if isinstance(r, dict) and r.get("pushed_at")), key=lambda r: r["pushed_at"], reverse=True)
+        for repo in recent[:MAX_ITEMS]:
+            date = str(repo["pushed_at"])[:10]
+            lines.append(f"- {date} · 推送到 [{repo['name']}]({repo['html_url']})")
     if not lines:
         lines = ["- 暂无最近动态"]
     root = Path(__file__).resolve().parent.parent
