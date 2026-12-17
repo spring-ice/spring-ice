@@ -38,10 +38,13 @@ def main():
     ]
     repos.sort(key=lambda repo: repo.get("updated_at") or "", reverse=True)
 
-    rows = [
-        f"| [{repo['name']]({repo['html_url']}) | {clean(repo.get('description'))} | {clean(repo.get('language'))} |"
-        for repo in repos
-    ]
+    rows = []
+    for repo in repos:
+        name = repo["name"]
+        url = repo["html_url"]
+        description = clean(repo.get("description"))
+        language = clean(repo.get("language"))
+        rows.append(f"| [{name}]({url}) | {description} | {language} |")
     table = "\n".join(
         ["| Project | Description | Language |", "| --- | --- | --- |", *rows]
     )
