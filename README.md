@@ -45,8 +45,6 @@ Building in Rust · Cloudflare · Open Source
 - 2026-12-17 · 推送到 [spring-ice.github.io](https://github.com/spring-ice/spring-ice.github.io)
 - 2026-12-17 · 推送到 [springice-blog](https://github.com/spring-ice/springice-blog)
 - 2026-12-17 · 推送到 [cf2dns-actions](https://github.com/spring-ice/cf2dns-actions)
-- 2021-05-18 · 推送到 [My-Actions](https://github.com/spring-ice/My-Actions)
-- 2021-05-14 · 推送到 [BilibiliTask](https://github.com/spring-ice/BilibiliTask)
 <!-- ACTIVITY:END -->
 
 ## 全部仓库（自动更新）
