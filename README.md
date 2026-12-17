@@ -41,7 +41,7 @@ Building in Rust · Cloudflare · Open Source
 ## 最近动态
 
 <!-- ACTIVITY:START -->
-- 动态加载中…
+- 暂无最近动态
 <!-- ACTIVITY:END -->
 
 ## 全部仓库（自动更新）
