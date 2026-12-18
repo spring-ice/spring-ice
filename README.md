@@ -6,7 +6,7 @@
 
 Building in Rust · Cloudflare · Open Source
 
-写小工具的人。把自己的服务全托管在 GitHub，零服务器，国内秒开。
+做开源小工具的人。自研博客引擎、图床与优选 IP 加速，全部托管在 GitHub，零服务器，国内秒开。
 
 [![Homepage](https://img.shields.io/badge/springice.cc-0288D1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://springice.cc)
 [![Blog](https://img.shields.io/badge/博客-26C6DA?style=for-the-badge&logo=rss&logoColor=white)](https://blog.springice.cc)
