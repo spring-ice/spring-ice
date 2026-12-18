@@ -1,10 +1,17 @@
+<div align="center">
+
+<img src="https://github.com/spring-ice.png" width="120" alt="SpringIce" />
+
 # SpringIce
 
 Building in Rust · Cloudflare · Open Source
 
 写小工具的人。把自己的服务全托管在 GitHub，零服务器，国内秒开。
 
-[springice.cc](https://springice.cc) · [博客](https://blog.springice.cc)
+[![Homepage](https://img.shields.io/badge/springice.cc-0288D1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://springice.cc)
+[![Blog](https://img.shields.io/badge/博客-26C6DA?style=for-the-badge&logo=rss&logoColor=white)](https://blog.springice.cc)
+
+</div>
 
 ## 精选项目
 
@@ -17,3 +24,20 @@ Building in Rust · Cloudflare · Open Source
 ## 技术栈
 
 Rust · Cloudflare · Linux · Docker · Git · Python
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spring-ice/spring-ice/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/spring-ice/spring-ice/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/spring-ice/spring-ice/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
