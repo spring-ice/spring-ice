@@ -45,16 +45,7 @@ def main():
         for n in stack if n in BADGE)
     text = README.read_text(encoding="utf-8")
     text = re.sub(r"<!-- STACK:START -->.*?<!-- STACK:END -->",
-                  f"<!-- STACK:START -->\n{plain}\n\n{badges}\n<!-- STACK:END -->", text, flags=re.S)
-    by_name = {r["name"]: r for r in repos}
-    def row(m):
-        name, url, desc = m.group(1), m.group(2), m.group(3).strip()
-        r = by_name.get(name)
-        if not r:
-            return m.group(0)
-        data = f"⭐ {r['stargazers_count']} · {r['language'] or '-'} · {r['pushed_at'][:10]}"
-        return f"| [{name}]({url}) | {desc} | {data} |"
-    text = re.sub(r"\| \[([^\]]+)\]\((https?://[^)]+)\) \| ([^|]+) \|[^|]*\|", row, text)
+                  f"<!-- STACK:START -->\n{badges}\n<!-- STACK:END -->", text, flags=re.S)
     README.write_text(text, encoding="utf-8")
     print("stack:", plain)
 
