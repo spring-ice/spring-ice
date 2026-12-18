@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/spring-ice.png" width="120" alt="SpringIce" />
+<img src="https://github.com/spring-ice.png" width="96" alt="SpringIce" />
 
 # SpringIce
 
@@ -17,9 +17,9 @@ Building in Rust · Cloudflare · Open Source
 
 | 项目 | 介绍 |
 | --- | --- |
-| [springice-blog](https://github.com/spring-ice/springice-blog) | 自研博客引擎与 console 后台，GitHub 托管，发布约 20 秒上线，国内秒开 |
-| [cf2dns-actions](https://github.com/spring-ice/cf2dns-actions) | Cloudflare 优选 IP 自动测速，每 15 分钟同步到 DNSPod 移动/联通/电信三线解析 |
-| [springice-images](https://github.com/spring-ice/springice-images) | 独立图床仓库，长缓存 + 优选 IP 加速，博客图片国内秒开 |
+| [<code>springice-blog</code>](https://github.com/spring-ice/springice-blog) | 自研博客引擎与 console 后台，GitHub 托管，发布约 20 秒上线，国内秒开 |
+| [<code>cf2dns-actions</code>](https://github.com/spring-ice/cf2dns-actions) | Cloudflare 优选 IP 自动测速，每 15 分钟同步到 DNSPod 移动/联通/电信三线解析 |
+| [<code>springice-images</code>](https://github.com/spring-ice/springice-images) | 独立图床仓库，长缓存 + 优选 IP 加速，博客图片国内秒开 |
 
 ## 技术栈
 
@@ -33,6 +33,8 @@ Building in Rust · Cloudflare · Open Source
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 <!-- STACK:END -->
+
+## 贡献
 
 <div align="center">
 
