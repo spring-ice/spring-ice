@@ -28,6 +28,38 @@ def api(path):
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
+def fetch_repo_intro(name):
+    """Project intro from the repo itself: first paragraph of its README.
+    Same logic as springice.cc sync, so both homepages match."""
+    try:
+        req = urllib.request.Request(
+            f"https://raw.githubusercontent.com/{USER}/{name}/main/README.md",
+            headers={"User-Agent": "springice-profile"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            text = resp.read().decode("utf-8")
+    except Exception as exc:
+        print("repo intro failed", name, exc)
+        return None
+    for ln in text.splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith(("#", "|", "<", "[", "!", "-", ">")):
+            continue
+        if "简体中文" in ln and "English" in ln:
+            continue
+        desc = re.sub(r"\*\*([^*]+)\*\*", r"\1", ln)
+        desc = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", desc)
+        desc = desc.replace("`", "").replace("自研", "").replace("与后台", "与 console 后台")
+        desc = re.split(r"[；;]", desc)[0].strip()
+        if len(desc) > 64:
+            desc = re.split(r"(?<=[。])", desc)[0].strip()
+        if len(desc) > 64:
+            cut = max(desc.rfind("：", 0, 64), desc.rfind("，", 0, 64),
+                      desc.rfind("、", 0, 64), desc.rfind(". ", 0, 64))
+            desc = desc[:cut].rstrip("，、. ") if cut > 20 else desc[:64].rstrip() + "…"
+        return desc.rstrip("。")
+    return None
+
+
 def main():
     repos = [r for r in api(f"/users/{USER}/repos?per_page=100") if not r["fork"] and r["name"] not in EXCLUDE]
     langs = {}
@@ -44,6 +76,11 @@ def main():
         f"![{n}](https://img.shields.io/badge/{BADGE[n][0]}-{BADGE[n][1]}?style=flat-square&logo={BADGE[n][2]}&logoColor=white)"
         for n in stack if n in BADGE)
     text = README.read_text(encoding="utf-8")
+    def _row(m):
+        intro = fetch_repo_intro(m.group(2))
+        return m.group(1) + (intro or m.group(3)) + " |" if intro else m.group(0)
+    text = re.sub(r"(\| \[<code>([\w-]+)</code>\]\(https://github\.com/spring-ice/[\w-]+\) \| )([^|]+)\|",
+                  _row, text)
     text = re.sub(r"<!-- STACK:START -->.*?<!-- STACK:END -->",
                   f"<!-- STACK:START -->\n{badges}\n<!-- STACK:END -->", text, flags=re.S)
     README.write_text(text, encoding="utf-8")

@@ -17,9 +17,9 @@ Building in Rust · Cloudflare · Open Source
 
 | 项目 | 介绍 |
 | --- | --- |
-| [<code>springice-blog</code>](https://github.com/spring-ice/springice-blog) | 零服务器、零成本、国内秒开的博客系统，Rust 引擎与 console 后台，托管在 GitHub |
-| [<code>cf2dns-actions</code>](https://github.com/spring-ice/cf2dns-actions) | 把 Cloudflare 优选 IP 自动更新到 DNSPod 解析，每 15 分钟执行，移动/联通/电信三线 |
-| [<code>springice-images</code>](https://github.com/spring-ice/springice-images) | SpringIce Blog 图床仓库，按年/月组织，独立域名长缓存加速 |
+| [<code>springice-blog</code>](https://github.com/spring-ice/springice-blog) | 零服务器、零成本、国内秒开的博客系统。Rust 引擎与 console 后台，托管在 GitHub |
+| [<code>cf2dns-actions</code>](https://github.com/spring-ice/cf2dns-actions) | 把 Cloudflare 优选 IP 自动更新到 DNSPod 解析 |
+| [<code>springice-images</code>](https://github.com/spring-ice/springice-images) | SpringIce Blog 的图床仓库 |
 
 ## 技术栈
 
