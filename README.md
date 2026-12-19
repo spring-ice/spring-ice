@@ -19,16 +19,15 @@ Building in Rust · Cloudflare · Open Source
 | --- | --- |
 | [<code>springice-blog</code>](https://github.com/spring-ice/springice-blog) | 零服务器、零成本、打开快的博客系统。成品文件存在 GitHub 仓库里， |
 | [<code>cf2dns-actions</code>](https://github.com/spring-ice/cf2dns-actions) | 把 Cloudflare 优选 IP 自动更新到 DNSPod 解析 |
-| [<code>springice-images</code>](https://github.com/spring-ice/springice-images) | 图床仓库：只存图片文件（按年/月组织）和清单 index.json |
+| [<code>springice-images</code>](https://github.com/spring-ice/springice-images) | SpringIce 的图片仓库：图片文件与清单，独立域名直接访问 |
 
 ## 技术栈
 
 <!-- STACK:START -->
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
